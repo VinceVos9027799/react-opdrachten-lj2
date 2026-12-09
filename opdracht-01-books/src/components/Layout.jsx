@@ -1,9 +1,5 @@
 const Layout = ({ children }) => {
-    return (
-        <div style={{ width: '80vw', margin: '0 auto' }}>
-            {children}
-        </div>
-    );
-}
+  return <div className="app-layout">{children}</div>;
+};
 
 export default Layout;
